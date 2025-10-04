@@ -43,7 +43,6 @@
 
 #define SERIAL_BUFFER_SIZE 4096
 #define MAX_TIMEOUT 2000
-#define ND_LOG_BUFFER_SIZE 256
 
 // field indexes in GINF
 #define gVersion     0
